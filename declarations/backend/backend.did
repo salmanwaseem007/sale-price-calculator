@@ -1,0 +1,10 @@
+service : {
+  getIvaOptions: () -> (vec record {
+                              text;
+                              text;
+                            }) query;
+  getProfitMarginOptions: () -> (vec record {
+                                       text;
+                                       text;
+                                     }) query;
+}

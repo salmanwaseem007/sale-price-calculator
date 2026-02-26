@@ -1,0 +1,8 @@
+{
+  "frontend/src/App.tsx": "Main application component with a centered price calculator layout using a gradient background, with footer removed for a cleaner, more focused appearance.",
+  "frontend/src/components/PriceCalculator.tsx": "Complete price calculator component with dropdowns for profit margin and IVA always displayed side by side in a responsive grid layout, number input for purchase cost with euro (€) symbol that now accepts both comma (\",\") and period (\".\") as decimal separators, real-time calculations, and detailed results display with consistent primary color styling for both Sale Price and Item Cost values formatted in euros.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching profit margin and IVA options from the backend, with IVA options sorted in ascending order by percentage value.",
+  "frontend/src/index.css": "Enhanced design system with purple-blue color palette using OKLCH values and custom styles to hide number input arrows",
+  "frontend/tailwind.config.js": "Updated Tailwind configuration with enhanced color system, custom shadows, and Inter font family",
+  "frontend/public/.well-known/ii-alternative-origins": "Internet Identity alternative origins configuration file specifying the custom domain for the sale price calculator application."
+}
